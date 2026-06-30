@@ -1,0 +1,15 @@
+{
+  "name": "rem0beg-catering-inventory",
+  "version": "2.0.0",
+  "description": "Rem0Beg Catering Inventory Manager — Netlify Functions + Supabase",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.109.0",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.22.0",
+    "ws": "^8.21.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.1"
+  }
+}

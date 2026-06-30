@@ -1,1 +1,0 @@
-{"functions":[{"bundler":"esbuild","buildData":{"runtimeAPIVersion":1},"mainFile":"/app/catering-deploy/netlify/functions/api.js","name":"api","priority":10,"runtimeVersion":"nodejs20.x","path":"/app/catering-deploy/.netlify/functions/api.zip","runtime":"js"}],"system":{"arch":"x64","platform":"linux"},"timestamp":1782855315220,"version":1}

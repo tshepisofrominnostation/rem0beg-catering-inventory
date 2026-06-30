@@ -1,1 +1,4 @@
-deploy.zip
+node_modules/
+.netlify/
+*.zip
+package-lock.json
